@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "scolor-dev-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-07-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "WEB_ORIGIN": "https://scolor-dev-web.sorairo-root.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "scolor-dev-db",
+      "database_id": "8222836b-4d87-4e76-b2d8-1119c3dd7819"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "scolor-dev-bucket"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "fc5d2c482ad34737865151142db6ab5e"
+    }
+  ]
+}
